@@ -4,7 +4,7 @@ Junior Software Engineer at **IBM** on the **watsonx Orchestrate** team. I gradu
 
 I've built applications across platforms, covering web & mobile apps, UI, backend microservices, data analytics, and AI/ML pipelines. More generally, I enjoy learning across domains.
 
-Some topics & hobbies I'm currently learning:
+Some topics & hobbies I'm currently learning outside of being a software engineer:
 
 - Electromagnetism & Quantum Mechanics (and, by extension, Quantum Computing)
 - Cryptography
